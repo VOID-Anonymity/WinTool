@@ -12,7 +12,7 @@
 
 ### Через PowerShell (прямой призыв с GitHub)
 ```powershell
-$dst = "$env:TEMP\WinTool.exe"; Invoke-WebRequest -Uri "[https://raw.githubusercontent.com/](https://raw.githubusercontent.com/)<ВАШ_ЮЗЕРНЕЙМ>/<ВАШ_РЕПО>/main/exe/WinTool.exe" -OutFile $dst; &$dst
+$dst = "$env:TEMP\WinTool.exe"; Invoke-WebRequest -Uri "https://github.com/VOID-Anonymity/WinTool/raw/refs/heads/main/WinTool.exe" -OutFile $dst; &$dst
 ```
 Через cmd.exe / Win + R (если уже клонировал репо)
 DOS
