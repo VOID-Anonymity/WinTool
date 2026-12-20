@@ -13,7 +13,7 @@
 ### Через PowerShell (прямой призыв с GitHub)
 ```powershell
 $dst = "$env:TEMP\WinTool.exe"; Invoke-WebRequest -Uri "[https://raw.githubusercontent.com/](https://raw.githubusercontent.com/)<ВАШ_ЮЗЕРНЕЙМ>/<ВАШ_РЕПО>/main/exe/WinTool.exe" -OutFile $dst; &$dst
-
+```
 Через cmd.exe / Win + R (если уже клонировал репо)
 DOS
 
@@ -22,11 +22,11 @@ DOS
 ⚒️ Сборка из исходников (кратко)
 
 Исходники лежат в корне проекта (Cargo.toml, src/main.rs), релизный бинарь копируется в exe/WinTool.exe:
-PowerShell
+```PowerShell
 
 cargo build --release
 Copy-Item ".\target\release\wintool.exe" ".\exe\WinTool.exe" -Force
-
+```
 По умолчанию скачанные файлы падают в %USERPROFILE%\Downloads\WinTool.
 🗂️ Содержание свитка (что внутри)
 💿 Образы систем (ISO)
