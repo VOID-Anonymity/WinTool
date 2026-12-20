@@ -10,14 +10,10 @@
 
 Готовый бинарь уже лежит в репозитории по пути **`exe/WinTool.exe`** — собирать вручную не обязательно.
 
-### Через PowerShell (прямой призыв с GitHub)
-```powershell
-$dst = "$env:TEMP\WinTool.exe"; Invoke-WebRequest -Uri "$dst = "$env:TEMP\WinTool.exe"; Invoke-WebRequest -Uri "https://github.com/VOID-Anonymity/WinTool/releases/latest/download/WinTool.exe" -OutFile $dst; & $dst" -OutFile $dst; &$dst
-```
-Через cmd.exe / Win + R (если уже клонировал репо)
-DOS
-
+### Через cmd.exe / Win + R (если уже клонировал репо)
+```DOS
 "C:\Users\NoName\Desktop\WinTool\exe\WinTool.exe"
+```
 
 ⚒️ Сборка из исходников (кратко)
 
