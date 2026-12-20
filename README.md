@@ -70,4 +70,3 @@ Copy-Item ".\target\release\wintool.exe" ".\exe\WinTool.exe" -Force
 
     Зеркала: ссылки на Archive.org и сторонние CDN со временем могут протухнуть — проверяй перед заливкой в прод.
 
-    Git: держи target/ в .gitignore, а exe/WinTool.exe оставляй, если хочешь быстрый запуск без компиляции.
